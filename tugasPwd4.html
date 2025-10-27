@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tugasPwd4.css">
+    <title>Tugas Pwd 4</title>
+</head>
+<body>
+   <header>
+        <h1>👽🐱 Kucing Alien dari Galaksi Andromeda 🛸</h1>
+        <p>Scroll ke bawah untuk menemukan misteri dunia kucing luar angkasa!</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <img src="cat alien.jpg" alt="Kucing Alien" class="alien-cat">
+            <p>
+                Di planet bernama *Mewlaxia*, hidup sekelompok kucing alien dengan kekuatan telepati
+                dan mata bercahaya. Mereka datang ke Bumi bukan untuk menaklukkan, tapi untuk mencari
+                <em>makanan kaleng terbaik di galaksi.</em>
+            </p>
+        </section>
+
+        <section class="story">
+            <p>
+                Setiap malam, mereka muncul di bawah sinar bulan, menatap bintang-bintang sambil 
+                memancarkan sinyal rahasia ke pesawat induk mereka di luar angkasa. 
+                Penduduk Bumi yang beruntung bisa melihat siluet mereka di atap rumah!
+            </p>
+            <p>
+                Konon, jika kamu menatap mata kucing alien terlalu lama, kamu bisa mendengar bisikan lembut 
+                tentang rahasia semesta dan resep makanan favorit mereka.
+            </p>
+            <img src="cat alien 2.jpg" alt="Kucing di Luar Angkasa" class="alien-cat">
+        </section>
+
+        <section class="long-content">
+            <p>Scroll terus ke bawah... Ada rahasia mantap! 🌌</p>
+            <p>Terus.... Aja 🚀</p>
+            <p>Pokoknya mantap</p>
+            <p>kalau mau ke atas lagi tekan tombol di bawah kanan yah..</p>
+        </section>
+    </main>
+
+    <button id="btnScrollTop">⬆</button>
+
+    <script>
+        const btnScrollTop = document.getElementById("btnScrollTop");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 500) {
+                btnScrollTop.style.display = "block";
+            } else {
+                btnScrollTop.style.display = "none";
+            }
+        });
+
+        btnScrollTop.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+    <button id="btnScrollTop">⬆</button>
+
+    <script>
+        const btnScrollTop = document.getElementById("btnScrollTop");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 500) {
+                btnScrollTop.style.display = "block";
+            } else {
+                btnScrollTop.style.display = "none";
+            }
+        });
+
+        btnScrollTop.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+    <footer>
+        <p>✨ Hehe 👽🐾</p>
+        <img src="unyu.jpg" alt="Kucing Alien Footer" class="footer-img">
+    </footer>
+</body>
+</html>
